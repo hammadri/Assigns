@@ -1,0 +1,7 @@
+Like for (5) agent should take the prompt for user then agent should make a call to fetch governance rules on runtime then agent should make a call for bio Bert extraction and if model is trained then agent should pass the data to trained model to get the predicted disease then agent should check if governance was on then medicines to be fetched from pakistani market based on its search tool otherwise medicines could be from anywhere in the world. Then agent should structure the response with predicted disease and its medicines and display it to user
+
+1) Use biobert for symptoms extraction from the prompt received by AI agent
+2) I want all the governance rules to be fetched on run time not just a few
+3) What is public 41 disease table? Didn't you use mimic demo dataset
+4) It shouldn't be using diseases.py thing rather ensemble would predict just one disease that should be the reply. A prediction system always predicts one disease not multiple
+5) Lastly agent should carry out all the orchestration and tasks not some python function.
